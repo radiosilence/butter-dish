@@ -1,0 +1,8 @@
+[package]
+name = "butter-core"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Control logic for the USB-C butter dish: no hardware, no unsafe, no allocation"
+license = "MIT"
+publish = false

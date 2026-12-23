@@ -1,0 +1,40 @@
+[package]
+name = "butter-fw"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Firmware for the butter dish controller, rev A (ESP32-C3)"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "butter-fw"
+path = "src/main.rs"
+test = false
+bench = false
+
+[features]
+default = ["rev-a"]
+# The circuit board in this pack.
+rev-a = []
+# Bought modules on a bench. Build with --no-default-features --features bench.
+bench = []
+
+[dependencies]
+butter-core = { path = "../core" }
+critical-section = "1.2"
+nb = "1.1"
+esp-hal = { version = "=1.2.3", features = ["esp32c3", "unstable"] }
+esp-backtrace = { version = "=0.20.0", features = ["esp32c3", "panic-handler", "println", "custom-halt"] }
+esp-println = { version = "=0.18.0", default-features = false, features = ["esp32c3", "jtag-serial", "critical-section"] }
+esp-bootloader-esp-idf = { version = "=0.6.0", features = ["esp32c3"] }
+esp-storage = { version = "=0.10.0", features = ["esp32c3"] }
+
+[profile.release]
+opt-level = "s"
+lto = "fat"
+codegen-units = 1
+debug = 2
+overflow-checks = false
+
+[workspace]

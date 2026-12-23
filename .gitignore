@@ -1,0 +1,5 @@
+target/
+*.kicad_prl
+fp-info-cache
+*-backups/
+.DS_Store

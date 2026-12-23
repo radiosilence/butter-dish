@@ -1,0 +1,24 @@
+[package]
+name = "butter-sim"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Runs the butter dish's real control code against a heat model of the dish"
+license = "MIT"
+publish = false
+
+[lib]
+name = "butter_sim"
+path = "src/lib.rs"
+
+[[bin]]
+name = "butter-sim"
+path = "src/main.rs"
+
+[dependencies]
+butter-core = { path = "../core" }
+
+[profile.release]
+opt-level = 3
+[profile.test]
+opt-level = 3

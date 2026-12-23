@@ -1,0 +1,39 @@
+Comment,Designator,Footprint,Qty,Manufacturer part,LCSC part,Notes
+1u,"C1,C7,C11",C_0603_1608Metric,3,,,25 V X7R 0603
+10u,"C2,C13",C_0805_2012Metric,2,,,25 V X5R 0805
+100n,"C3,C4,C10,C12,C17,C20,C21,C22",C_0603_1608Metric,8,,,50 V X7R 0603
+22u,"C5,C6,C26",C_0805_2012Metric,3,,,10 V X5R 0805
+10u,"C8,C9",C_0805_2012Metric,2,,,10 V X5R 0805
+100u,C14,CP_Elec_6.3x7.7,1,,,"25 V low-ESR polymer, 6.3 mm can"
+100n,C15,C_0603_1608Metric,1,,,25 V X7R 0603
+22n,"C16,C24",C_0603_1608Metric,2,,,50 V X7R 0603
+22u,"C18,C19",C_1210_3225Metric,2,,,"25 V X7R 1210, not polarised"
+470n,C25,C_0603_1608Metric,1,,,25 V X7R 0603
+SMF22A,D1,D_SOD-123F,1,SMF22A,,"Surge clamp, 22 V standoff, so that a charger giving 20 V by mistake does it no harm"
+green,D2,LED_0603_1608Metric,1,,,Lit when the charger has agreed a voltage
+2A 24V,F1,Fuse_1812_4532Metric,1,SMD1812P200TF/24,C434887,"Resettable fuse, 2 A hold, 24 V, 1812"
+USB-C,J1,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,1,USB4105-GF-A,,"USB-C socket, 16 pin, top mount"
+B3B-XH-A,J2,JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical,1,B3B-XH-A,,"Both thermal cutoffs, wired in series across pins 1 and 3"
+B2B-XH-A,J3,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,1,B2B-XH-A,,"Peltier module, red to pin 1"
+FAN-4,"J4,J5",FanPinHeader_1x04_P2.54mm_Vertical,2,FAN-4,,Fan next to the board: speed is read from this one; Other fan
+B3B-PH-K-S,"J6,J7,J8",JST_PH_B3B-PH-K_1x03_P2.00mm_Vertical,3,B3B-PH-K-S,,"10k linear pot, wiper in the middle; Both DS18B20 sensors, joined; Eight WS2812B lights"
+4u7,L1,L_Sunlord_SWPA4030S,1,SWPA4030S4R7MT,,"4.7 uH, 2 A or more"
+47u,L2,L_Sunlord_SWPA8040S,1,SWPA8040S470MT,C83466,"47 uH, 1.55 A"
+AO3401A,Q1,SOT-23,1,AO3401A,,P-channel supply switch
+2N7002,"Q2,Q3",SOT-23,2,2N7002,,Open-drain fan speed signal; fans run flat out if the program stops; Turns the supply switch on
+1k,R1,R_0603_1608Metric,1,ERJ-PA3F1001V,,"1 %, 0603 rated 0.25 W"
+10k,"R2,R5,R6,R7,R8,R15,R20",R_0603_1608Metric,7,,,"1 %, 0603"
+1k,"R4,R10,R21",R_0603_1608Metric,3,,,0603
+2k0,R9,R_0603_1608Metric,1,,,"1 %, 0603: 2 V per amp, limit 1.65 A"
+100k,"R11,R12,R13,R14,R22,R23",R_0603_1608Metric,6,,,"1 %, 0603; 1 %, 0603: holds the power off until the program runs"
+33k,R16,R_0603_1608Metric,1,,,"1 %, 0603"
+4k7,R17,R_0603_1608Metric,1,,,0603
+330,R19,R_0603_1608Metric,1,,,0603
+BOOT,SW2,SW_SPST_B3U-1000P,1,B3U-1000P,,Hold while plugging in USB to force program loading
+ESP32-C3-WROOM-02,U1,ESP32-C3-WROOM-02,1,ESP32-C3-WROOM-02-N4,,Controller module
+CH224K,U2,ESSOP-10-1EP_3.9x4.9mm_P1.00mm,1,CH224K,C970725,"USB PD sink controller. Pins 2, 3 and 9 grounded by track: that asks for 9 V"
+AP63205,U3,TSOT-23-6,1,AP63205WU-7,,5 V 2 A buck converter
+AP2112K-3.3,U4,SOT-23-5,1,AP2112K-3.3TRG1,,3.3 V 600 mA regulator
+DRV8876,U5,HTSSOP-16-1EP_4.4x5mm_P0.65mm_EP3.4x5mm_Mask3x3mm_ThermalVias,1,DRV8876PWPR,,H-bridge driver with current sense
+74AHCT1G125,U6,SOT-23-5,1,SN74AHCT1G125DBVR,,Lifts the light data from 3.3 to 5 V
+USBLC6-2SC6,U7,SOT-23-6,1,USBLC6-2SC6,,Static clamp for the USB data pair

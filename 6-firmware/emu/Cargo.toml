@@ -1,0 +1,17 @@
+[package]
+name = "butter-emu"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.95"
+description = "Runs the compiled butter dish program on a pretend ESP32-C3 wired to the heat model"
+license = "MIT"
+publish = false
+
+[dependencies]
+butter-core = { path = "../core" }
+butter-sim = { path = "../sim" }
+object = { version = "0.37", default-features = false, features = ["read", "std"] }
+
+[profile.release]
+opt-level = 3
+debug = 1

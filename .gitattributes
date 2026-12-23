@@ -1,0 +1,6 @@
+*.step -diff linguist-generated
+*.stl binary
+*.3mf binary
+*.kicad_pcb -diff linguist-generated
+*.kicad_sch linguist-generated
+5-circuit-board/assembly-guide.html linguist-generated

@@ -1,0 +1,36 @@
+﻿Item,How many,"What it is for, and what to look for","About, GBP"
+"Control board, made and fitted from folder 5",1,"100 x 22.5 x 1.6 mm, 4 layers. The smallest order is usually five boards, two fitted",145
+Noctua NF-A4x20 5V PWM fan,2,"Or any 40 x 40 x 20 mm, 5 V, 4-pin PWM fan. The board is drawn for these",28
+TEC1-12703 Peltier module,1,"40 x 40 mm, 3 A, sealed edges, about 4.7 mm thick",5
+"Extruded aluminium heatsink, 100 x 80 x 27 mm",1,"5 mm base, about 20 fins along the 100 mm side",7
+"Pan, 1050 aluminium 2 mm, cut, folded and welded",2,From Pan flat pattern.dxf,75
+"Butter tray, 304 stainless 1 mm, cut, folded and welded",1,"From Butter tray flat pattern.dxf. Food goes in it, so ask for smooth welds",45
+"6082 flat bar, 40 x 15 mm, 100 mm long",1,The cold block,8
+"PETG filament, cream, flame retardant V-0, 1 kg",1,"The base needs V-0, since the electronics sit in it. The lid can use the same roll",38
+"PETG filament, cobalt blue",1,"Both rings, about 60 g",18
+"PETG filament, clear",1,"The light bar, a few grams",2
+"Brass knob and dial, turned, CW510L lead-free",1,Or print them,70
+"XPS foam sheet, 20 mm, 600 x 400 mm",1,"Six strips, four ends and the lid slab, with plenty over",10
+"Foil-faced PIR board, 20 mm, 300 x 200 mm",1,"The foam floor. Not XPS, which softens at about 75 °C",8
+"KSD9700 thermal cutoff, normally closed, 55 °C, insulated case",1,On the liner. Buy a spare,2
+"KSD9700 thermal cutoff, normally closed, 70 °C, insulated case",1,On the heatsink. Buy a spare,2
+"DS18B20 temperature sensor, TO-92",2,Buy from a proper distributor: fakes are common,5
+"WS2812B LED stick, 8 LEDs, 51 x 10 mm",1,The light bar,4
+"10 k linear potentiometer, 9 mm, 6 mm D shaft, such as Alpha RD901F",1,"The dial, with its M7 nut",3
+"M3 x 25 pan head screw, stainless",2,Clamps the Peltier,
+"M3 nylon shoulder washer, 7 mm flange, 4.4 mm neck",2,Under those screws,
+"M3 x 8 countersunk screw, stainless",4,Holds the deck down,
+"M3 x 5.7 heat-set insert, 4.6 mm outside",4,In the base,
+M2.5 x 6 self-tapping screw,4,Holds the board,
+M4 x 12 pan head screw and 9 mm washer,1,Holds the knob,
+M3 x 6 grub screw,1,Holds the dial. All the screws together,12
+"Stick-on rubber foot, 12.7 x 3.5 mm",6,,3
+"Hollow silicone seal cord, 4 x 3 mm",1,Half a metre,5
+"Two-part thermal epoxy, about 10 g",1,"Cutoffs, sensors and the block",9
+Thermal paste,1,Both faces of the Peltier,5
+"Food-safe silicone sealant, neutral cure",1,"Pans, foam joints and lid",8
+"JST XH lead, 2.5 mm, 2-way and 3-way",2,"Peltier and cutoffs, wires already crimped",2
+"JST PH lead, 2.0 mm, 3-way",3,"Dial, lights and sensors, wires already crimped",3
+"Silicone wire 0.5 mm2, hook-up wire and heat-shrink",1,"2 m of red and 1 m of black silicone wire, 2 m each of six colours of thin wire",5
+Blue enamel paint and two-part epoxy,1,Lettering and the lid rim,
+"USB-C charger, 20 W or more, with 9 V, and a cable",1,"A cable that carries data, for loading the program",17
