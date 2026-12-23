@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>USB-C butter dish</title>
+<meta name="claude:search" content="A product page for a butter dish that plugs into USB-C and warms or cools itself to keep a block of butter at 18 °C. Scroll to lift the lid of a 3D model, take it apart, slice it open and see where the heat goes, then set a room temperature and watch the difference. It also has a simulated heatwave day, the figures, the drawings and how to build one. Butter yellow and cobalt blue.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A butter dish that plugs into USB-C and warms or cools itself, designed to hold butter at 18 °C in a cold kitchen or a heatwave.">
+<meta property="og:title" content="USB-C butter dish">
+<meta property="og:description" content="It warms or cools itself, to hold a block of butter at 18 °C in a cold kitchen or a heatwave.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://radiosilence.github.io/butter-dish/img/card.jpg">
+<meta property="og:url" content="https://radiosilence.github.io/butter-dish/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://radiosilence.github.io/butter-dish/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffd95f" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1a47" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/icon.svg">
+<link rel="preload" href="fonts/caprasimo-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bar">
+  <a class="mark" href="#top"><svg viewBox="0 0 34 26" aria-hidden="true"><path d="M3 12h28v9a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3z" fill="var(--shell)"/><path d="M2 10.5h30v3H2z" fill="var(--blue)"/><path d="M4 10.500C4 5.500 7 4 11 4h12c4 0 7 1.500 7 6.500z" fill="var(--shell)"/><circle cx="17" cy="2.800" r="2.300" fill="#cf9a3c"/><circle cx="17" cy="18.500" r="2.800" fill="#cf9a3c"/></svg>USB-C butter dish</a>
+  <nav><a href="#inside">Inside</a><a href="#kitchen">Try it</a><a href="#drawings">Drawings</a><a href="#build">Build one</a></nav>
+</header>
+<main id="top">
+<section class="story">
+  <div class="stage" id="stage">
+    <picture><source srcset="img/poster-night.webp" media="(prefers-color-scheme: dark)"><img class="poster" src="img/poster.webp" alt="A cream butter dish with the word BUTTER on its lid, two cobalt blue rims, a brass knob and a brass dial." width="900" height="900"></picture>
+    <canvas id="view" aria-hidden="true"></canvas>
+    <svg id="lines" aria-hidden="true"></svg>
+    <div id="tags" aria-hidden="true"></div>
+    <p class="load" id="load" hidden></p>
+  </div>
+  <div class="steps">
+    <article class="step hero">
+      <h1>The butter dish that plugs into USB-C</h1>
+      <p class="lead">It warms or cools itself, to hold a block of butter at 18&nbsp;°C. That’s soft enough to spread and not runny, in a cold kitchen or a heatwave.</p>
+      <p class="status">It’s a full design on paper. Nobody has built one yet.</p>
+      <p class="acts"><a class="btn" href="#inside">See inside</a> <a class="btn line" href="#build">Build one</a></p>
+    </article>
+    <article class="step">
+      <h2>Lift the lid</h2>
+      <p>It takes an ordinary 250&nbsp;g block, on a steel tray that lifts out to wash.</p>
+      <p>Turn the brass dial to choose how soft you like it, from 15 to 21&nbsp;°C. The bar above it glows blue while it cools, orange while it warms and yellow when it’s there.</p>
+    </article>
+    <article class="step" id="inside">
+      <h2>Half the work is foam</h2>
+      <p>Twenty millimetres of it wraps the butter on every side, so there isn’t much weather left to fight.</p>
+      <p>The lid hides a second aluminium pan. Without it, the top of the block would reach about 26&nbsp;°C in a 40&nbsp;°C room. With it, the whole block should stay within a degree.</p>
+    </article>
+    <article class="step">
+      <h2>The other half is a heat pump</h2>
+      <p>Under the butter sits a Peltier module, a ceramic tile about the size of a cracker. Send current one way and its top goes cold. Send it the other way and it goes warm.</p>
+      <p>A heatsink and two quiet fans deal with whatever it pumps out.</p>
+    </article>
+    <article class="step">
+      <h2>Where the heat goes</h2>
+      <p>In a 40&nbsp;°C room, roughly two watts of heat creep in through the foam. The aluminium gathers it up and the Peltier pushes it down into the heatsink.</p>
+      <p>The fans blow it out of the side. All of that should take 4.7&nbsp;watts, which is less than an old phone charger gives out.</p>
+    </article>
+    <article class="step wide" id="kitchen">
+      <h2>Try your kitchen</h2>
+      <p class="ask"><label for="room">Room temperature</label><output id="roomOut" for="room">32&nbsp;°C</output></p>
+      <input type="range" id="room" min="10" max="50" step="1" value="32">
+      <p class="ask"><label for="dial">Dial</label><output id="dialOut" for="dial">18&nbsp;°C</output></p>
+      <input type="range" id="dial" min="15" max="21" step="0.5" value="18">
+      <dl class="read" aria-live="polite">
+        <div><dt>On a plate</dt><dd id="plain">Melting</dd></div>
+        <div><dt>In the dish</dt><dd id="inDish">18.0 to 18.6&nbsp;°C</dd></div>
+        <div><dt>Power</dt><dd id="watts">1.8&nbsp;W</dd></div>
+        <div><dt>On a 20,000&nbsp;mAh power bank</dt><dd id="hours">36 hours</dd></div>
+      </dl>
+      <p class="acts"><button class="btn line" id="peek" type="button" aria-pressed="false">Lift the lid</button></p>
+      <p class="small">Worked out by the same simulation the control program was tested in.</p>
+    </article>
+    <article class="step" id="board">
+      <h2>A brain on a blue board</h2>
+      <p>One 100&nbsp;mm circuit board runs the lot: 70 parts, with the USB-C socket at the back.</p>
+      <p>Its program is written in Rust. On its first run it works out for itself which sensor is which, and whether you wired the Peltier backwards. It has passed 19 test runs on a simulated chip, and hasn’t run on a real one.</p>
+    </article>
+  </div>
+</section>
+<section class="band day" id="day">
+  <div class="in">
+    <div class="say"><h2>A 36&nbsp;°C day, from fridge to toast</h2>
+    <p>A block straight from the fridge goes in at 7&nbsp;am. It should be soft by about 8.15, and then hold through the afternoon with the lid off for three meals.</p>
+    <p>The whole 26 hours takes <strong>35&nbsp;watt-hours</strong>, about half of a 20,000&nbsp;mAh power bank.</p></div>
+    <figure><svg id="chart" role="img" aria-label="Line chart of a simulated day. The room climbs from 17 °C at 6 am to 36 °C at 3.30 pm. The butter goes in at 5 °C at 7 am, passes 15 °C just after 8 am and stays near 18 °C for the rest of the day."></svg><p class="tip" id="tip" hidden></p>
+    <figcaption>Simulated, at the 18&nbsp;°C setting. The pale band is the dial’s range.</figcaption></figure>
+  </div>
+</section>
+<section class="band facts">
+  <div class="in">
+    <h2>The figures</h2>
+    <dl class="big">
+      <div><dd>18&nbsp;°C</dd><dt>Held in rooms from 10 to 50&nbsp;°C, or any setting from 15 to 21</dt></div>
+      <div><dd>4.7&nbsp;W</dd><dt>From the plug, in a 40&nbsp;°C room. A mild kitchen takes less than half a watt</dt></div>
+      <div><dd>17&nbsp;cm wide</dd><dt>And 15 deep and 15 tall, dial and knob included</dt></div>
+      <div><dd>1 hour</dd><dt>To soften a block from the fridge</dt></div>
+    </dl>
+    <table class="spec"><tbody>
+      <tr><th>Power</th><td>USB-C. Any charger that offers 9&nbsp;V gives it full strength, and a plain 5&nbsp;V one gives it half</td></tr>
+      <tr><th>Butter</th><td>One 250&nbsp;g block, 96 × 66 × 46&nbsp;mm</td></tr>
+      <tr><th>Noise</th><td>Two 40&nbsp;mm fans, about 18&nbsp;dB(A) flat out by their maker’s figures, and off in a mild room</td></tr>
+      <tr><th>Case</th><td>3D printed, with flame-retardant plastic for the base</td></tr>
+      <tr><th>If something goes wrong</th><td>The program stops and shows a red light. Two thermal cutoffs, separate from the program, are there to cut the power if it gets too hot</td></tr>
+      <tr><th>Washing</th><td>Tray in the sink. Wipe the rest, and keep it out of water</td></tr>
+    </tbody></table>
+  </div>
+</section>
+<section class="band draw" id="drawings">
+  <div class="in"><h2>The drawings</h2><p>Every part is drawn, down to the screws. These are the main sheets.</p></div>
+  <div class="reel" id="reel" tabindex="0" aria-label="Drawings"></div>
+  <div class="in turn"><p class="acts"><button type="button" class="btn line" id="prev">Previous</button><button type="button" class="btn line" id="next">Next</button><a class="btn" id="full" href="blueprint/index.html">The full blueprint</a></p></div>
+</section>
+<section class="band make" id="build">
+  <div class="in two">
+    <div><h2>Build one</h2>
+    <p>You’d need a 3D printer, a soldering iron, a drill and a few evenings. Parts come to about <strong>£265</strong> if you fold the metal and solder the board yourself, or <strong>£566</strong> with all of that bought in. Those are estimates.</p>
+    <p class="acts"><a class="btn" id="repo" href="https://github.com/radiosilence/butter-dish">Get the files on GitHub</a></p>
+    <p>The firmware is MIT and the rest is CC BY 4.0, so make one, change it or sell it, as long as you credit James Cleveland.</p></div>
+    <ul class="files">
+      <li><strong>3D model</strong> as STEP, and print files for the plastic parts</li>
+      <li><strong>Flat patterns and drilling drawings</strong> for the pans, tray, block and heatsink</li>
+      <li><strong>Circuit board</strong>: KiCad project, Gerbers, parts list and placement file</li>
+      <li><strong>Program</strong> in Rust, with its tests and simulator</li>
+      <li><strong>Assembly guide</strong>, step by step, with bench checks</li>
+    </ul>
+  </div>
+</section>
+<section class="band know">
+  <div class="in"><h2>What nobody knows yet</h2>
+  <ul class="limits">
+    <li><strong>If it works.</strong> Every figure here comes from calculation and simulation, because nobody has built one.</li>
+    <li><strong>If the wiring and heating are sound.</strong> Have someone qualified check the design before you plug one in, and don’t leave a first one running on its own.</li>
+    <li><strong>How it copes with a drop, or years of use.</strong> Neither has been tested.</li>
+    <li><strong>How long your butter keeps.</strong> It’s soft butter, so treat it like butter left on the side: a day or two, then back in the fridge.</li>
+  </ul></div>
+</section>
+</main>
+<footer class="band foot"><div class="in"><p>USB-C butter dish, 2026. A design, not a product you can buy.</p><p><a href="https://github.com/radiosilence/butter-dish">Source on GitHub</a></p></div></footer>
+<script type="importmap">{"imports":{"three":"./lib/three.module.min.js"}}</script>
+<script type="module" src="page.js"></script>
+<script type="module" src="stage.js"></script>
+</body>
+</html>
