@@ -1,0 +1,13 @@
+* switch-on: run with  ngspice switch-on.cir
+* Plugs in at 5 V, goes to 9 V, then closes the supply switch.
+* plot v(vm) v(gate) v(p9v)
+.param vlow=5 vhigh=9 thigh=5m rcable=0.2 ohms=4.3 dt=0 duty=0.5 tpwr=10m tpwm=40m toffp=9 kl=1 kc=0.8 qvt=0.9 qkp=22 qrd=0.03 rds=0.35 uvr=4.45 uvf=4.35 r9=2k r10=1k tshort=9 tramp=3m rfuse=0.05 rcut=0.1 ph=3.3 pbuck=1.0
+.include board.inc
+
+.options method=trap reltol=0.005 abstol=1u vntol=200u gmin=1e-9 itl4=200 chgtol=1e-12 trtol=7
+.tran 0.5u 39m 0 0.5u uic
+.control
+run
+plot v(p9v) v(vm) v(gate)
+.endc
+.end

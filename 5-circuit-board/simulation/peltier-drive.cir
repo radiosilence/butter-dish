@@ -1,0 +1,13 @@
+* peltier-drive: run with  ngspice peltier-drive.cir
+* 1.2 A into the Peltier, which is shorted at 45 ms.
+* plot i(l2) i(vitec)
+.param vlow=5 vhigh=9 thigh=5m rcable=0.2 ohms=4.3 dt=0 duty=0.73 tpwr=10m tpwm=40m toffp=9 kl=1 kc=0.8 qvt=0.9 qkp=22 qrd=0.03 rds=0.35 uvr=4.45 uvf=4.35 r9=2k r10=1k tshort=45m tramp=3m rfuse=0.05 rcut=0.1 ph=3.3 pbuck=1.0
+.include board.inc
+
+.options method=trap reltol=0.005 abstol=1u vntol=200u gmin=1e-9 itl4=200 chgtol=1e-12 trtol=7
+.tran 0.2u 50m 39.9m 0.2u uic
+.control
+run
+plot i(l2) i(vitec)
+.endc
+.end

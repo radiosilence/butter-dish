@@ -37,7 +37,7 @@ The kitchen pictures are renders, not photos.
 | [2-printed-parts](2-printed-parts) | STL for each plastic part, and 3MF with walls, infill and supports set |
 | [3-sheet-metal-and-foam](3-sheet-metal-and-foam) | Flat patterns as DXF, for a laser cutter |
 | [4-3d-model](4-3d-model) | The whole assembly as STEP |
-| [5-circuit-board](5-circuit-board) | Gerbers, parts list and placement for a board house, the KiCad project, the schematic, and a page to solder by |
+| [5-circuit-board](5-circuit-board) | Gerbers, parts list and placement for a board house, the KiCad project, the schematic, and a page to solder by. [simulation](5-circuit-board/simulation) tests it in ngspice |
 | [6-firmware](6-firmware) | The Rust source, the compiled file to load, a simulator and a chip emulator |
 
 The website is on the `gh-pages` branch.
